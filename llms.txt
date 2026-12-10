@@ -1,0 +1,24 @@
+# FullEnrich MCP Server
+
+> Official remote MCP server for FullEnrich, a B2B contact enrichment platform. Search people and companies, enrich verified work emails and mobile phone numbers through waterfall enrichment across 25+ data providers, and export results to CSV or JSON.
+
+- Endpoint: https://mcp.fullenrich.com/mcp
+- Transport: Streamable HTTP
+- Authentication: OAuth 2.1 (PKCE, dynamic client registration). Sign in with a FullEnrich account; no API key.
+- Requires: a FullEnrich account with credits
+- MCP Registry name: io.github.FullEnrich/fullenrich
+
+This repository holds documentation and client configuration only. The server is hosted by FullEnrich and its source code is not public.
+
+## Docs
+
+- [README](https://github.com/FullEnrich/fullenrich-mcp/blob/main/README.md): setup for Claude, Claude Code, ChatGPT, Cursor, VS Code, Windsurf, Codex CLI, Gemini CLI and stdio-only clients, the 13 tools, credits, security and troubleshooting
+- [.mcp.json](https://github.com/FullEnrich/fullenrich-mcp/blob/main/.mcp.json): generic MCP server declaration with "type": "http"
+- [API documentation](https://docs.fullenrich.com): FullEnrich REST API
+- [Pricing](https://fullenrich.com/pricing)
+
+## Optional
+
+- [FullEnrich skills](https://github.com/FullEnrich/fullenrich-skills): guided agent workflows and plugin packaging built on this server
+- [Privacy policy](https://fullenrich.com/privacy-policy)
+- [Trust Center](https://fullenrich.com/trust)
