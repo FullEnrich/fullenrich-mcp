@@ -1,6 +1,6 @@
 # FullEnrich MCP Server
 
-> Official remote MCP server for FullEnrich, a B2B contact enrichment platform. Search people and companies, enrich verified work emails and mobile phone numbers through waterfall enrichment across 25+ data providers, and export results to CSV or JSON.
+> Official remote MCP server for FullEnrich, a B2B contact enrichment platform. Search people and companies, enrich verified work emails and mobile phone numbers through waterfall enrichment across 20+ data providers, and export results to CSV or JSON.
 
 - Endpoint: https://mcp.fullenrich.com/mcp
 - Transport: Streamable HTTP

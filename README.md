@@ -33,7 +33,7 @@ This repository is the public distribution page of the FullEnrich MCP server: do
 ## What you can do
 
 - **Find people and companies** by title, seniority, function, industry, location, company size or name.
-- **Enrich contacts** with verified work emails and mobile phone numbers, through waterfall enrichment across 25+ data providers.
+- **Enrich contacts** with verified work emails and mobile phone numbers, through waterfall enrichment across 20+ data providers.
 - **Reverse-lookup** a contact from an email address.
 - **Export** search and enrichment results to CSV or JSON.
 - **Check credits** before any paid action.
