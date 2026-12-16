@@ -4,6 +4,8 @@
 
 # FullEnrich MCP Server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/fullenrich-fullenrich-mcp-h39azp?v=57c9562727a961124401a6c94df1a64b)](https://m8ven.ai/mcp/fullenrich-fullenrich-mcp-h39azp?s=readme)
+
 <p align="center">
   Official remote MCP server for <a href="https://fullenrich.com">FullEnrich</a>: search B2B people and companies, enrich verified work emails and mobile phone numbers, and export results, from any MCP client.
 </p>
